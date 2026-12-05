@@ -71,6 +71,7 @@
 
 ### Chat Clients
 
+- [Bellcote](https://kutiworks.com/apps/bellcote) - A native menu bar client for WhatsApp Web, built in SwiftUI with Liquid Glass. [![Open-Source Software][OSS Icon]](https://github.com/ahmetmemiguven/Bellcote) ![Freeware][Freeware Icon]
 - [ChitChat](https://github.com/stonesam92/ChitChat) - A native Mac app wrapper for WhatsApp Web. [![Open-Source Software][OSS Icon]](https://github.com/stonesam92/ChitChat) ![Freeware][Freeware Icon]
 - [Telegram](https://itunes.apple.com/us/app/telegram/id747648890?mt=12) - A messaging app with a focus on speed and security, it’s super fast, simple and free. [![Open-Source Software][OSS Icon]](https://github.com/overtake/TelegramSwift) ![Freeware][Freeware Icon]
 - [Textual](https://www.codeux.com/textual/) - An Internet Relay Chat (IRC) client. [![Open-Source Software][OSS Icon]](https://github.com/Codeux-Software/Textual)
